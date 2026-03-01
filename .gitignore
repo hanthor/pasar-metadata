@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+
+# Do not ignore icons/ and screenshots/ because we want the repo to host them!
